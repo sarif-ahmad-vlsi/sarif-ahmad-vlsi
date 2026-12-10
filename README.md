@@ -67,7 +67,7 @@ I am interested in ASIC/SoC design and verification, digital design, and develop
 
 ### 🤝 Connect With Me
 
-- **LinkedIn:** https://www.linkedin.com/in/ahmad-a-68b500138/
+- **LinkedIn:** https://www.linkedin.com/in/ahmad-a-68b500138
 - **GitHub:** https://github.com/sarif-ahmad-vlsi
 - **Email:** ahmadsarif1996@gmail.com
 
